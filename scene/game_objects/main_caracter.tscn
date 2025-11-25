@@ -298,7 +298,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_d545y"]
-size = Vector2(42, 45)
+size = Vector2(42, 49)
 
 [node name="CharacterBody2D" type="CharacterBody2D"]
 script = ExtResource("1_d545y")
@@ -312,5 +312,5 @@ animation = &"run"
 autoplay = "default"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(13, 20.5)
+position = Vector2(13, 18.5)
 shape = SubResource("RectangleShape2D_d545y")

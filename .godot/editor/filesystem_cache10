@@ -1,49 +1,49 @@
 63f7b34db8d8cdea90c76aacccf841ec
-::res://::1763990868
-::res://assets/::1763990750
-::res://assets/background/::1763990750
-Brown.png::CompressedTexture2D::8896634112735589947::1763990861::1763990861::1::::<><><>0<>0<>e22148d0538446c5185c824425d88e7c<>res://.godot/imported/Brown.png-d4846fd45908aeba7e0a39355637f148.ctex::
-Gray.png::CompressedTexture2D::2923322888347421907::1763990861::1763990861::1::::<><><>0<>0<>af14c4389bf4662103e6b9ed12033ed8<>res://.godot/imported/Gray.png-e2fca82532237dd3d82b4ba19f32cc4a.ctex::
-Green.png::CompressedTexture2D::264334859577957739::1763990861::1763990861::1::::<><><>0<>0<>99be190c53d8b7b6ec327c8c717d62fe<>res://.godot/imported/Green.png-c8cb3fa3b8c1a08968c5f808f33c2317.ctex::
-::res://assets/character/::1763990750
-default.png::CompressedTexture2D::3764924379495630176::1763990861::1763990861::1::::<><><>0<>0<>b5b6121e7527375850cf1d5422d7eb3f<>res://.godot/imported/default.png-be866d16bddd887d74e0c9440344bacf.ctex::
-Idle (32x32).png::CompressedTexture2D::3237009802081654477::1763990861::1763990861::1::::<><><>0<>0<>85323805c952dddd782c5902445db2d8<>res://.godot/imported/Idle (32x32).png-806501277ef50c03dcede374617aed98.ctex::
-Jump (32x32).png::CompressedTexture2D::7761345205447164755::1763990861::1763990861::1::::<><><>0<>0<>9feaea036c6625e878c5544d6f9c8c59<>res://.godot/imported/Jump (32x32).png-08b43026e01ec10de869f7c1f82a9e93.ctex::
-Run (32x32).png::CompressedTexture2D::2341164834539854947::1763990861::1763990861::1::::<><><>0<>0<>0157186daa040dedaaf84e34ecd1c27e<>res://.godot/imported/Run (32x32).png-729cb1f03c499caf10b161c23b503655.ctex::
-::res://assets/font/::1763990750
-ComingSoon-Regular.ttf::FontFile::9028910481759645076::1763990861::1763990861::1::::<><><>0<>0<>95a294ac1872fe1edfc791b13e32f1ff<>res://.godot/imported/ComingSoon-Regular.ttf-e863b1b5b56bb6a164e55b7350d64160.fontdata::
-OpenSans-VariableFont_wdth,wght.ttf::FontFile::7792095990839261982::1763990861::1763990861::1::::<><><>0<>0<>99d78f56bd48650195d1ac8c81f6f251<>res://.godot/imported/OpenSans-VariableFont_wdth,wght.ttf-f1c5f356a8f8778447af0f05be45a262.fontdata::
-Restart.png::CompressedTexture2D::5856219648103761369::1763990861::1763990861::1::::<><><>0<>0<>a6335bfbacc66d23b6a541d3c443b93c<>res://.godot/imported/Restart.png-f4590f1d76cb1a56ae0c2c3ea017aa87.ctex::
-Settings.png::CompressedTexture2D::272537698481439063::1763990861::1763990861::1::::<><><>0<>0<>b6f36f76f1518142fecab0d4951b31b7<>res://.godot/imported/Settings.png-d81ee6ac03c0e7cb5cda4139b7265dca.ctex::
-::res://assets/game_elements/::1763990808
-Appearing (96x96).png::CompressedTexture2D::3479614283574246752::1763990861::1763990861::1::::<><><>0<>0<>e33aeb2d64a5fc9a0d06d73d9ad3d7d9<>res://.godot/imported/Appearing (96x96).png-f440ad8ee347689d4140da1592903ad1.ctex::
-Bananas.png::CompressedTexture2D::164329375028908415::1763990861::1763990861::1::::<><><>0<>0<>96ca1de26f33043675d60ab6f5d0c8e4<>res://.godot/imported/Bananas.png-92ad8e3229b67e5ecfcda5c90c767708.ctex::
-Desappearing (96x96).png::CompressedTexture2D::1272572163331161989::1763990861::1763990861::1::::<><><>0<>0<>80625601a34db9e47adbc9efb581c7a9<>res://.godot/imported/Desappearing (96x96).png-674d49e945427ea2a5a30d42cefa208f.ctex::
-End (Idle).png::CompressedTexture2D::4534620704450877751::1763990861::1763990861::1::::<><><>0<>0<>c57bf51c762f6272f4aaf09c055aebd6<>res://.godot/imported/End (Idle).png-c6836d13d8b58db2cb2f04793964a8f0.ctex::
-game_manager.gd::GDScript::7547278048006824466::1763990861::0::1::::<>Node<><>0<>0<><>::
-heart pixel art 32x32.png::CompressedTexture2D::4793544378687693214::1763990861::1763990861::1::::<><><>0<>0<>e1526731570f3422a26588603f97bffb<>res://.godot/imported/heart pixel art 32x32.png-9a266119b908f39dea1a54c4553d8759.ctex::
-Restart.png::CompressedTexture2D::8325513197533404250::1763990861::1763990861::1::::<><><>0<>0<>db6c8d5f8adb4c0423f18895b7ac5ed3<>res://.godot/imported/Restart.png-ecfda05915344314c3e20b94322336e4.ctex::
-Settings.png::CompressedTexture2D::5611552645594521206::1763990861::1763990861::1::::<><><>0<>0<>d7ddd25760217fb894a20898c8990036<>res://.godot/imported/Settings.png-773141c122c0237cd6f0bc5927e3f1a2.ctex::
-::res://assets/menu/::1763990750
-cooltext496650785591553.png::CompressedTexture2D::3712037938427388728::1763990861::1763990861::1::::<><><>0<>0<>03d10a5870a76f4efb1367558bc3da4b<>res://.godot/imported/cooltext496650785591553.png-857d29213731276fa9c25ba9ee66c6cd.ctex::
-::res://assets/terrain/::1763990750
-Terrain (16x16).png::CompressedTexture2D::8708666186027687975::1763990861::1763990861::1::::<><><>0<>0<>b726df01015f04129a409bcb3dd1623d<>res://.godot/imported/Terrain (16x16).png-4227b1e431baf19618dc32dd311914a2.ctex::
-::res://scene/::1763990750
-::res://scene/game_objects/::1763990750
-colectable.gd::GDScript::8497991691777771539::1763990861::0::1::::<>Area2D<><>0<>0<><>::
-colectable.tscn::PackedScene::497895990065189994::1763990861::0::1::::<><><>0<>0<><>::uid://dtcqxf6jg1jvv::::res://scene/game_objects/colectable.gd<>uid://cluql2jsvifn::::res://assets/game_elements/Bananas.png
-enemy.gd::GDScript::2101795340158615755::1763990861::0::1::::<>RigidBody2D<><>0<>0<><>::
-enemy.tscn::PackedScene::6255940314593743308::1763990861::0::1::::<><><>0<>0<><>::uid://bmebcw0wbp1r2::::res://assets/character/Idle (32x32).png<>uid://47ei6ctt85jj::::res://scene/game_objects/enemy.gd
-fall_area.gd::GDScript::9087167804690834238::1763990861::0::1::::<>Area2D<><>0<>0<><>::
-finish.gd::GDScript::1889786079082975678::1763990861::0::1::::<>Area2D<><>0<>0<><>::
-finish.tscn::PackedScene::4390026908989405354::1763990861::0::1::::<><><>0<>0<><>::uid://16orayoi2lle::::res://scene/game_objects/finish.gd<>uid://b5uusm2i2m5ot::::res://assets/game_elements/End (Idle).png
-main_caracter.gd::GDScript::240415530729818440::1763990861::0::1::::<>CharacterBody2D<><>0<>0<><>::
-main_caracter.tscn::PackedScene::8608871173478609025::1763990861::0::1::::<><><>0<>0<><>::uid://dopuxvaiquyi::::res://scene/game_objects/main_caracter.gd<>uid://ditwhsfiw2bn4::::res://assets/character/Jump (32x32).png<>uid://btv00wfuxr66o::::res://assets/character/default.png<>uid://bpts0eev4o881::::res://assets/game_elements/Appearing (96x96).png<>uid://sepcvygjsxrh::::res://assets/game_elements/Desappearing (96x96).png<>uid://8mcv4bxiwd5l::::res://assets/character/Run (32x32).png
-::res://scene/levels/::1763990792
-level1.tscn::PackedScene::1131596608526132959::1763990861::0::1::::<><><>0<>0<><>::uid://dfr7tjgx6fg1o::::res://assets/game_elements/game_manager.gd<>uid://d1bs6lmj78xj::::res://assets/background/Green.png<>uid://dwcspvpkgj7wt::::res://assets/terrain/Terrain (16x16).png<>uid://duwg36ekeqf02::::res://scene/game_objects/main_caracter.tscn<>uid://hdgjk8wrry4y::::res://scene/game_objects/colectable.tscn<>uid://b3stdpxfetsi1::::res://scene/game_objects/finish.tscn<>uid://b85qix6bg7hhw::::res://scene/levels/level2.tscn<>uid://caka8f04fv6nq::::res://assets/game_elements/heart pixel art 32x32.png<>uid://8qu2jd70jxyf::::res://scene/levels/pause.gd<>uid://dqu68r2m3lqni::::res://assets/game_elements/Restart.png<>uid://cl7jpm0378mws::::res://assets/game_elements/Settings.png
-level2.tscn::PackedScene::4765570870586175328::1763990861::0::1::::<><><>0<>0<><>::uid://dfr7tjgx6fg1o::::res://assets/game_elements/game_manager.gd<>uid://bhwcx3g6qxq48::::res://assets/background/Gray.png<>uid://dwcspvpkgj7wt::::res://assets/terrain/Terrain (16x16).png<>uid://duwg36ekeqf02::::res://scene/game_objects/main_caracter.tscn<>uid://hdgjk8wrry4y::::res://scene/game_objects/colectable.tscn<>uid://b3stdpxfetsi1::::res://scene/game_objects/finish.tscn<>uid://23ps2h5lp0su::::res://scene/levels/level3.tscn<>uid://caka8f04fv6nq::::res://assets/game_elements/heart pixel art 32x32.png<>uid://8qu2jd70jxyf::::res://scene/levels/pause.gd<>uid://dqu68r2m3lqni::::res://assets/game_elements/Restart.png<>uid://cl7jpm0378mws::::res://assets/game_elements/Settings.png
-level3.tscn::PackedScene::1953845684844799492::1763990861::0::1::::<><><>0<>0<><>::uid://dfr7tjgx6fg1o::::res://assets/game_elements/game_manager.gd<>uid://dy0ui8heouvix::::res://assets/background/Brown.png<>uid://dwcspvpkgj7wt::::res://assets/terrain/Terrain (16x16).png<>uid://duwg36ekeqf02::::res://scene/game_objects/main_caracter.tscn<>uid://hdgjk8wrry4y::::res://scene/game_objects/colectable.tscn<>uid://b3stdpxfetsi1::::res://scene/game_objects/finish.tscn<>uid://b2jbb26lke7cr::::res://scene/main_menu/main_menu.tscn<>uid://cveoom7xpfupg::::res://scene/game_objects/enemy.tscn<>uid://d2p5lc7xyhhte::::res://scene/game_objects/fall_area.gd<>uid://caka8f04fv6nq::::res://assets/game_elements/heart pixel art 32x32.png<>uid://8qu2jd70jxyf::::res://scene/levels/pause.gd<>uid://dqu68r2m3lqni::::res://assets/game_elements/Restart.png<>uid://cl7jpm0378mws::::res://assets/game_elements/Settings.png
-pause.gd::GDScript::2350524919243074217::1763990861::0::1::::<>Node<><>0<>0<><>::
-::res://scene/main_menu/::1763990750
-main_menu.gd::GDScript::4593841166386724144::1763990861::0::1::::<>Node<><>0<>0<><>::
-main_menu.tscn::PackedScene::4300162831025922869::1763990861::0::1::::<><><>0<>0<><>::uid://b6pj5meivsdu3::::res://scene/main_menu/main_menu.gd<>uid://dy0ui8heouvix::::res://assets/background/Brown.png<>uid://bs5eythsu7tmu::::res://assets/menu/cooltext496650785591553.png<>uid://djasxhae7cvby::::res://assets/font/OpenSans-VariableFont_wdth,wght.ttf
+::res://::1763992457
+::res://assets/::1763905763
+::res://assets/background/::1763806593
+Brown.png::CompressedTexture2D::8896634112735589947::1763757737::1763806593::1::::<><><>0<>0<>e22148d0538446c5185c824425d88e7c<>res://.godot/imported/Brown.png-d4846fd45908aeba7e0a39355637f148.ctex::
+Gray.png::CompressedTexture2D::2923322888347421907::1763755173::1763806593::1::::<><><>0<>0<>af14c4389bf4662103e6b9ed12033ed8<>res://.godot/imported/Gray.png-e2fca82532237dd3d82b4ba19f32cc4a.ctex::
+Green.png::CompressedTexture2D::264334859577957739::1763719497::1763806593::1::::<><><>0<>0<>99be190c53d8b7b6ec327c8c717d62fe<>res://.godot/imported/Green.png-c8cb3fa3b8c1a08968c5f808f33c2317.ctex::
+::res://assets/character/::1763806653
+default.png::CompressedTexture2D::3764924379495630176::1763804024::1763806643::1::::<><><>0<>0<>b5b6121e7527375850cf1d5422d7eb3f<>res://.godot/imported/default.png-be866d16bddd887d74e0c9440344bacf.ctex::
+Idle (32x32).png::CompressedTexture2D::3237009802081654477::1763804062::1763806653::1::::<><><>0<>0<>85323805c952dddd782c5902445db2d8<>res://.godot/imported/Idle (32x32).png-806501277ef50c03dcede374617aed98.ctex::
+Jump (32x32).png::CompressedTexture2D::7761345205447164755::1763720333::1763806643::1::::<><><>0<>0<>9feaea036c6625e878c5544d6f9c8c59<>res://.godot/imported/Jump (32x32).png-08b43026e01ec10de869f7c1f82a9e93.ctex::
+Run (32x32).png::CompressedTexture2D::2341164834539854947::1763721115::1763806643::1::::<><><>0<>0<>0157186daa040dedaaf84e34ecd1c27e<>res://.godot/imported/Run (32x32).png-729cb1f03c499caf10b161c23b503655.ctex::
+::res://assets/font/::1763904151
+ComingSoon-Regular.ttf::FontFile::9028910481759645076::1763892116::1763904120::1::::<><><>0<>0<>95a294ac1872fe1edfc791b13e32f1ff<>res://.godot/imported/ComingSoon-Regular.ttf-e863b1b5b56bb6a164e55b7350d64160.fontdata::
+OpenSans-VariableFont_wdth,wght.ttf::FontFile::7792095990839261982::1763892199::1763904120::1::::<><><>0<>0<>99d78f56bd48650195d1ac8c81f6f251<>res://.godot/imported/OpenSans-VariableFont_wdth,wght.ttf-f1c5f356a8f8778447af0f05be45a262.fontdata::
+Restart.png::CompressedTexture2D::5856219648103761369::1763904150::1763904146::1::::<><><>0<>0<>a6335bfbacc66d23b6a541d3c443b93c<>res://.godot/imported/Restart.png-f4590f1d76cb1a56ae0c2c3ea017aa87.ctex::
+Settings.png::CompressedTexture2D::272537698481439063::1763904150::1763904151::1::::<><><>0<>0<>b6f36f76f1518142fecab0d4951b31b7<>res://.godot/imported/Settings.png-d81ee6ac03c0e7cb5cda4139b7265dca.ctex::
+::res://assets/game_elements/::1763910139
+Appearing (96x96).png::CompressedTexture2D::3479614283574246752::1763906131::1763906166::1::::<><><>0<>0<>e33aeb2d64a5fc9a0d06d73d9ad3d7d9<>res://.godot/imported/Appearing (96x96).png-f440ad8ee347689d4140da1592903ad1.ctex::
+Bananas.png::CompressedTexture2D::164329375028908415::1763750399::1763806612::1::::<><><>0<>0<>96ca1de26f33043675d60ab6f5d0c8e4<>res://.godot/imported/Bananas.png-92ad8e3229b67e5ecfcda5c90c767708.ctex::
+Desappearing (96x96).png::CompressedTexture2D::1272572163331161989::1763906131::1763906166::1::::<><><>0<>0<>80625601a34db9e47adbc9efb581c7a9<>res://.godot/imported/Desappearing (96x96).png-674d49e945427ea2a5a30d42cefa208f.ctex::
+End (Idle).png::CompressedTexture2D::4534620704450877751::1763754149::1763806612::1::::<><><>0<>0<>c57bf51c762f6272f4aaf09c055aebd6<>res://.godot/imported/End (Idle).png-c6836d13d8b58db2cb2f04793964a8f0.ctex::
+game_manager.gd::GDScript::7547278048006824466::1763910139::0::1::::<>Node<><>0<>0<><>::
+heart pixel art 32x32.png::CompressedTexture2D::4793544378687693214::1763802832::1763806612::1::::<><><>0<>0<>e1526731570f3422a26588603f97bffb<>res://.godot/imported/heart pixel art 32x32.png-9a266119b908f39dea1a54c4553d8759.ctex::
+Restart.png::CompressedTexture2D::8325513197533404250::1763905756::1763905756::1::::<><><>0<>0<>db6c8d5f8adb4c0423f18895b7ac5ed3<>res://.godot/imported/Restart.png-ecfda05915344314c3e20b94322336e4.ctex::
+Settings.png::CompressedTexture2D::5611552645594521206::1763905756::1763905756::1::::<><><>0<>0<>d7ddd25760217fb894a20898c8990036<>res://.godot/imported/Settings.png-773141c122c0237cd6f0bc5927e3f1a2.ctex::
+::res://assets/menu/::1763806652
+cooltext496650785591553.png::CompressedTexture2D::3712037938427388728::1763757671::1763806634::1::::<><><>0<>0<>03d10a5870a76f4efb1367558bc3da4b<>res://.godot/imported/cooltext496650785591553.png-857d29213731276fa9c25ba9ee66c6cd.ctex::
+::res://assets/terrain/::1763806658
+Terrain (16x16).png::CompressedTexture2D::8708666186027687975::1763719633::1763806658::1::::<><><>0<>0<>b726df01015f04129a409bcb3dd1623d<>res://.godot/imported/Terrain (16x16).png-4227b1e431baf19618dc32dd311914a2.ctex::
+::res://scene/::1763904120
+::res://scene/game_objects/::1763916044
+colectable.gd::GDScript::8497991691777771539::1763757059::0::1::::<>Area2D<><>0<>0<><>::
+colectable.tscn::PackedScene::497895990065189994::1763806611::0::1::::<><><>0<>0<><>::uid://dtcqxf6jg1jvv::::res://scene/game_objects/colectable.gd<>uid://cluql2jsvifn::::res://assets/game_elements/Bananas.png
+enemy.gd::GDScript::2101795340158615755::1763894304::0::1::::<>RigidBody2D<><>0<>0<><>::
+enemy.tscn::PackedScene::6255940314593743308::1763807023::0::1::::<><><>0<>0<><>::uid://bmebcw0wbp1r2::::res://assets/character/Idle (32x32).png<>uid://47ei6ctt85jj::::res://scene/game_objects/enemy.gd
+fall_area.gd::GDScript::9087167804690834238::1763806269::0::1::::<>Area2D<><>0<>0<><>::
+finish.gd::GDScript::1889786079082975678::1763916044::0::1::::<>Area2D<><>0<>0<><>::
+finish.tscn::PackedScene::4390026908989405354::1763806611::0::1::::<><><>0<>0<><>::uid://16orayoi2lle::::res://scene/game_objects/finish.gd<>uid://b5uusm2i2m5ot::::res://assets/game_elements/End (Idle).png
+main_caracter.gd::GDScript::240415530729818440::1763910139::0::1::::<>CharacterBody2D<><>0<>0<><>::
+main_caracter.tscn::PackedScene::8608871173478609025::1763907904::0::1::::<><><>0<>0<><>::uid://dopuxvaiquyi::::res://scene/game_objects/main_caracter.gd<>uid://ditwhsfiw2bn4::::res://assets/character/Jump (32x32).png<>uid://btv00wfuxr66o::::res://assets/character/default.png<>uid://bpts0eev4o881::::res://assets/game_elements/Appearing (96x96).png<>uid://sepcvygjsxrh::::res://assets/game_elements/Desappearing (96x96).png<>uid://8mcv4bxiwd5l::::res://assets/character/Run (32x32).png
+::res://scene/levels/::1763917444
+level1.tscn::PackedScene::1131596608526132959::1763917444::0::1::::<><><>0<>0<><>::uid://dfr7tjgx6fg1o::::res://assets/game_elements/game_manager.gd<>uid://d1bs6lmj78xj::::res://assets/background/Green.png<>uid://dwcspvpkgj7wt::::res://assets/terrain/Terrain (16x16).png<>uid://duwg36ekeqf02::::res://scene/game_objects/main_caracter.tscn<>uid://hdgjk8wrry4y::::res://scene/game_objects/colectable.tscn<>uid://b3stdpxfetsi1::::res://scene/game_objects/finish.tscn<>uid://b85qix6bg7hhw::::res://scene/levels/level2.tscn<>uid://caka8f04fv6nq::::res://assets/game_elements/heart pixel art 32x32.png<>uid://8qu2jd70jxyf::::res://scene/levels/pause.gd<>uid://dqu68r2m3lqni::::res://assets/game_elements/Restart.png<>uid://cl7jpm0378mws::::res://assets/game_elements/Settings.png
+level2.tscn::PackedScene::4765570870586175328::1763915830::0::1::::<><><>0<>0<><>::uid://dfr7tjgx6fg1o::::res://assets/game_elements/game_manager.gd<>uid://bhwcx3g6qxq48::::res://assets/background/Gray.png<>uid://dwcspvpkgj7wt::::res://assets/terrain/Terrain (16x16).png<>uid://duwg36ekeqf02::::res://scene/game_objects/main_caracter.tscn<>uid://hdgjk8wrry4y::::res://scene/game_objects/colectable.tscn<>uid://b3stdpxfetsi1::::res://scene/game_objects/finish.tscn<>uid://23ps2h5lp0su::::res://scene/levels/level3.tscn<>uid://caka8f04fv6nq::::res://assets/game_elements/heart pixel art 32x32.png<>uid://8qu2jd70jxyf::::res://scene/levels/pause.gd<>uid://dqu68r2m3lqni::::res://assets/game_elements/Restart.png<>uid://cl7jpm0378mws::::res://assets/game_elements/Settings.png
+level3.tscn::PackedScene::1953845684844799492::1763915538::0::1::::<><><>0<>0<><>::uid://dfr7tjgx6fg1o::::res://assets/game_elements/game_manager.gd<>uid://dy0ui8heouvix::::res://assets/background/Brown.png<>uid://dwcspvpkgj7wt::::res://assets/terrain/Terrain (16x16).png<>uid://duwg36ekeqf02::::res://scene/game_objects/main_caracter.tscn<>uid://hdgjk8wrry4y::::res://scene/game_objects/colectable.tscn<>uid://b3stdpxfetsi1::::res://scene/game_objects/finish.tscn<>uid://b2jbb26lke7cr::::res://scene/main_menu/main_menu.tscn<>uid://cveoom7xpfupg::::res://scene/game_objects/enemy.tscn<>uid://d2p5lc7xyhhte::::res://scene/game_objects/fall_area.gd<>uid://caka8f04fv6nq::::res://assets/game_elements/heart pixel art 32x32.png<>uid://8qu2jd70jxyf::::res://scene/levels/pause.gd<>uid://dqu68r2m3lqni::::res://assets/game_elements/Restart.png<>uid://cl7jpm0378mws::::res://assets/game_elements/Settings.png
+pause.gd::GDScript::2350524919243074217::1763915479::0::1::::<>Node<><>0<>0<><>::
+::res://scene/main_menu/::1763910380
+main_menu.gd::GDScript::4593841166386724144::1763910380::0::1::::<>Node<><>0<>0<><>::
+main_menu.tscn::PackedScene::4300162831025922869::1763910296::0::1::::<><><>0<>0<><>::uid://b6pj5meivsdu3::::res://scene/main_menu/main_menu.gd<>uid://dy0ui8heouvix::::res://assets/background/Brown.png<>uid://bs5eythsu7tmu::::res://assets/menu/cooltext496650785591553.png<>uid://djasxhae7cvby::::res://assets/font/OpenSans-VariableFont_wdth,wght.ttf

@@ -1,3 +1,1 @@
-res://scene/levels/level1.tscn
-res://assets/game_elements/game_manager.gd
-res://scene/levels/level2.tscn
+res://scene/game_objects/main_caracter.tscn

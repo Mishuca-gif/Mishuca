@@ -1,0 +1,151 @@
+[gd_scene load_steps=11 format=3 uid="uid://b2jbb26lke7cr"]
+
+[ext_resource type="Script" uid="uid://b6pj5meivsdu3" path="res://scene/main_menu/main_menu.gd" id="1_3hwhh"]
+[ext_resource type="Texture2D" uid="uid://dy0ui8heouvix" path="res://assets/background/Brown.png" id="2_wg6mi"]
+[ext_resource type="Texture2D" uid="uid://bs5eythsu7tmu" path="res://assets/menu/cooltext496650785591553.png" id="3_dxo2e"]
+[ext_resource type="FontFile" uid="uid://djasxhae7cvby" path="res://assets/font/OpenSans-VariableFont_wdth,wght.ttf" id="4_isrph"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_e8klu"]
+bg_color = Color(0.18039216, 0.5254902, 0.67058825, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.105882354, 0.36862746, 0.47843137, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+shadow_color = Color(0, 0, 0, 0.2509804)
+shadow_size = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ywaph"]
+bg_color = Color(0.20392157, 0.59607846, 0.85882354, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.050980393, 0.2784314, 0.6313726, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_spnib"]
+bg_color = Color(0.18039216, 0.5254902, 0.67058825, 1)
+border_color = Color(0, 1, 0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_isrph"]
+bg_color = Color(1, 0.41960785, 0.41960785, 0.1254902)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.41960785, 0.41960785, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0, 0, 0, 0.1254902)
+shadow_size = 3
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_vny3a"]
+bg_color = Color(1, 0.32156864, 0.32156864, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.827451, 0.18431373, 0.18431373, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1vqx8"]
+bg_color = Color(1, 0.41960785, 0.41960785, 0.2509804)
+border_color = Color(1, 0.32156864, 0.32156864, 1)
+
+[node name="MainMenu" type="Node"]
+script = ExtResource("1_3hwhh")
+
+[node name="TextureRect2" type="TextureRect" parent="."]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_wg6mi")
+stretch_mode = 1
+
+[node name="TextureRect" type="TextureRect" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -412.0
+offset_top = -251.0
+offset_right = 421.58228
+offset_bottom = -8.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("3_dxo2e")
+
+[node name="play" type="Button" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -189.0
+offset_top = 5.0
+offset_right = 190.28711
+offset_bottom = 127.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_colors/font_color = Color(0.875, 0.875, 0.875, 1)
+theme_override_colors/font_focus_color = Color(0.53333336, 1, 0.53333336, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0.6666667)
+theme_override_colors/font_hover_color = Color(1, 1, 0.6666667, 0.8)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.5019608)
+theme_override_constants/outline_size = 15
+theme_override_fonts/font = ExtResource("4_isrph")
+theme_override_font_sizes/font_size = 70
+theme_override_styles/normal = SubResource("StyleBoxFlat_e8klu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ywaph")
+theme_override_styles/focus = SubResource("StyleBoxFlat_spnib")
+text = "Play"
+
+[node name="quit" type="Button" parent="."]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -189.0
+offset_top = 146.0
+offset_right = 190.28711
+offset_bottom = 268.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_focus_color = Color(0.53333336, 1, 0.53333336, 1)
+theme_override_colors/font_pressed_color = Color(1, 1, 1, 0.6666667)
+theme_override_colors/font_hover_color = Color(1, 1, 0.6666667, 0.8)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 0.5019608)
+theme_override_colors/icon_pressed_color = Color(1, 1, 1, 1)
+theme_override_constants/outline_size = 15
+theme_override_fonts/font = ExtResource("4_isrph")
+theme_override_font_sizes/font_size = 70
+theme_override_styles/normal = SubResource("StyleBoxFlat_isrph")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_vny3a")
+theme_override_styles/hover = SubResource("StyleBoxFlat_1vqx8")
+text = "Quit"
+
+[connection signal="pressed" from="play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="quit" to="." method="_on_quit_pressed"]

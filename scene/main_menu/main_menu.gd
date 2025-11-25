@@ -1,0 +1,6 @@
+extends Node
+func _on_quit_pressed() -> void:
+	print("Ieșire din joc...")
+	get_tree().quit()
+func _on_play_pressed() -> void:
+	get_tree().change_scene_to_file("res://scene/levels/level1.tscn")

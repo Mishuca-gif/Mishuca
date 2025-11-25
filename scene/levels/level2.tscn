@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://b85qix6bg7hhw"]
+[gd_scene load_steps=14 format=3 uid="uid://b85qix6bg7hhw"]
 
 [ext_resource type="Script" uid="uid://dfr7tjgx6fg1o" path="res://assets/game_elements/game_manager.gd" id="1_iorjr"]
 [ext_resource type="Texture2D" uid="uid://bhwcx3g6qxq48" path="res://assets/background/Gray.png" id="2_lg4fo"]
@@ -6,6 +6,11 @@
 [ext_resource type="PackedScene" uid="uid://duwg36ekeqf02" path="res://scene/game_objects/main_caracter.tscn" id="4_8hvcc"]
 [ext_resource type="PackedScene" uid="uid://hdgjk8wrry4y" path="res://scene/game_objects/colectable.tscn" id="5_imcex"]
 [ext_resource type="PackedScene" uid="uid://b3stdpxfetsi1" path="res://scene/game_objects/finish.tscn" id="6_iim8x"]
+[ext_resource type="PackedScene" uid="uid://23ps2h5lp0su" path="res://scene/levels/level3.tscn" id="7_iorjr"]
+[ext_resource type="Texture2D" uid="uid://caka8f04fv6nq" path="res://assets/game_elements/heart pixel art 32x32.png" id="8_5ksox"]
+[ext_resource type="Script" uid="uid://8qu2jd70jxyf" path="res://scene/levels/pause.gd" id="9_8hvcc"]
+[ext_resource type="Texture2D" uid="uid://dqu68r2m3lqni" path="res://assets/game_elements/Restart.png" id="10_imcex"]
+[ext_resource type="Texture2D" uid="uid://cl7jpm0378mws" path="res://assets/game_elements/Settings.png" id="11_iim8x"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7mycd"]
 texture = ExtResource("3_5ksox")
@@ -206,7 +211,7 @@ sources/0 = SubResource("TileSetAtlasSource_7mycd")
 [node name="GameManager" type="Node" parent="." node_paths=PackedStringArray("hearts")]
 unique_name_in_owner = true
 script = ExtResource("1_iorjr")
-hearts = [NodePath(""), NodePath(""), NodePath("")]
+hearts = [NodePath("../UI/Hearts/HBoxContainer/Heart"), NodePath("../UI/Hearts/HBoxContainer/Heart2"), NodePath("../UI/Hearts/HBoxContainer/Heart3")]
 
 [node name="SceneObjects" type="Node" parent="."]
 
@@ -267,8 +272,107 @@ position = Vector2(1967, 195)
 
 [node name="Finish" parent="SceneObjects" instance=ExtResource("6_iim8x")]
 position = Vector2(218, -143)
+target_level = ExtResource("7_iorjr")
 
 [node name="UI" type="CanvasLayer" parent="."]
+
+[node name="Hearts" type="Panel" parent="UI"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -198.0
+offset_bottom = 65.0
+grow_horizontal = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="UI/Hearts"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -93.5
+offset_top = -26.0
+offset_right = 93.5
+offset_bottom = 26.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="Heart" type="TextureRect" parent="UI/Hearts/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("8_5ksox")
+expand_mode = 2
+
+[node name="Heart2" type="TextureRect" parent="UI/Hearts/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("8_5ksox")
+expand_mode = 2
+
+[node name="Heart3" type="TextureRect" parent="UI/Hearts/HBoxContainer"]
+texture_filter = 1
+layout_mode = 2
+texture = ExtResource("8_5ksox")
+expand_mode = 2
+
+[node name="Pause" type="Node" parent="UI"]
+script = ExtResource("9_8hvcc")
+
+[node name="PausePanel" type="Panel" parent="UI/Pause"]
+unique_name_in_owner = true
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="UI/Pause/PausePanel"]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -177.0
+offset_top = -123.0
+offset_right = 183.0
+offset_bottom = -35.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 50
+text = "GAME PAUSED"
+
+[node name="VBoxContainer" type="VBoxContainer" parent="UI/Pause/PausePanel"]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.5
+anchor_top = 0.614
+anchor_right = 0.5
+anchor_bottom = 0.614
+offset_left = -223.0
+offset_top = -126.87201
+offset_right = 216.0
+offset_bottom = 129.12799
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 16
+
+[node name="Resume" type="Button" parent="UI/Pause/PausePanel/VBoxContainer"]
+process_mode = 3
+texture_filter = 1
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Resume"
+
+[node name="Menu" type="Button" parent="UI/Pause/PausePanel/VBoxContainer"]
+process_mode = 3
+texture_filter = 1
+layout_mode = 2
+theme_override_font_sizes/font_size = 30
+text = "Go to main menu"
 
 [node name="Panel" type="Panel" parent="UI"]
 offset_left = 23.0
@@ -288,3 +392,35 @@ theme_override_font_sizes/font_size = 30
 text = "Points: 0"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="restart_settings" type="Node" parent="UI"]
+
+[node name="restart" type="TextureButton" parent="UI/restart_settings"]
+texture_filter = 1
+offset_left = 20.0
+offset_top = 10.0
+offset_right = 48.333332
+offset_bottom = 35.333336
+scale = Vector2(3, 3)
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture_normal = ExtResource("10_imcex")
+stretch_mode = 3
+metadata/_edit_use_anchors_ = true
+
+[node name="settings" type="TextureButton" parent="UI/restart_settings"]
+texture_filter = 1
+offset_left = 106.0
+offset_top = 10.0
+offset_right = 134.33333
+offset_bottom = 35.333336
+scale = Vector2(3, 3)
+size_flags_horizontal = 3
+size_flags_vertical = 3
+texture_normal = ExtResource("11_iim8x")
+stretch_mode = 3
+
+[connection signal="pressed" from="UI/Pause/PausePanel/VBoxContainer/Resume" to="UI/Pause" method="_on_button_pressed"]
+[connection signal="pressed" from="UI/Pause/PausePanel/VBoxContainer/Menu" to="UI/Pause" method="_on_menu_pressed"]
+[connection signal="pressed" from="UI/restart_settings/restart" to="UI/Pause" method="_on_restart_pressed"]
+[connection signal="pressed" from="UI/restart_settings/settings" to="UI/Pause" method="_on_settings_pressed"]
