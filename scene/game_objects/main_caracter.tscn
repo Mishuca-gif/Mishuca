@@ -1,162 +1,158 @@
 [gd_scene load_steps=46 format=3 uid="uid://duwg36ekeqf02"]
 
-[ext_resource type="Script" uid="uid://dopuxvaiquyi" path="res://scene/main_caracter.gd" id="1_g7alq"]
-[ext_resource type="Texture2D" uid="uid://btv00wfuxr66o" path="res://assets/character/default.png" id="2_ybirc"]
-[ext_resource type="Texture2D" uid="uid://ditwhsfiw2bn4" path="res://assets/character/Jump (32x32).png" id="3_y4x2i"]
-[ext_resource type="Texture2D" uid="uid://8mcv4bxiwd5l" path="res://assets/character/Run (32x32).png" id="4_u0bol"]
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_ro5xw"]
-load_path = "res://.godot/imported/Appearing (96x96).png-f440ad8ee347689d4140da1592903ad1.ctex"
+[ext_resource type="Script" uid="uid://dopuxvaiquyi" path="res://scene/game_objects/main_caracter.gd" id="1_d545y"]
+[ext_resource type="Texture2D" uid="uid://ditwhsfiw2bn4" path="res://assets/character/Jump (32x32).png" id="1_kuuou"]
+[ext_resource type="Texture2D" uid="uid://btv00wfuxr66o" path="res://assets/character/default.png" id="2_adui1"]
+[ext_resource type="Texture2D" uid="uid://bpts0eev4o881" path="res://assets/game_elements/Appearing (96x96).png" id="2_bqt6m"]
+[ext_resource type="Texture2D" uid="uid://sepcvygjsxrh" path="res://assets/game_elements/Desappearing (96x96).png" id="4_bpmpa"]
+[ext_resource type="Texture2D" uid="uid://8mcv4bxiwd5l" path="res://assets/character/Run (32x32).png" id="4_t4piw"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_hxsty"]
-atlas = SubResource("CompressedTexture2D_ro5xw")
+atlas = ExtResource("2_bqt6m")
 region = Rect2(0, 0, 96, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_g37lb"]
-atlas = SubResource("CompressedTexture2D_ro5xw")
+atlas = ExtResource("2_bqt6m")
 region = Rect2(96, 0, 96, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_d6xil"]
-atlas = SubResource("CompressedTexture2D_ro5xw")
+atlas = ExtResource("2_bqt6m")
 region = Rect2(192, 0, 96, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_nq0vn"]
-atlas = SubResource("CompressedTexture2D_ro5xw")
+atlas = ExtResource("2_bqt6m")
 region = Rect2(288, 0, 96, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_dfauu"]
-atlas = SubResource("CompressedTexture2D_ro5xw")
+atlas = ExtResource("2_bqt6m")
 region = Rect2(384, 0, 96, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_dc48n"]
-atlas = SubResource("CompressedTexture2D_ro5xw")
+atlas = ExtResource("2_bqt6m")
 region = Rect2(480, 0, 96, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_polhl"]
-atlas = SubResource("CompressedTexture2D_ro5xw")
+atlas = ExtResource("2_bqt6m")
 region = Rect2(576, 0, 96, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_kuqpa"]
-atlas = ExtResource("2_ybirc")
+atlas = ExtResource("2_adui1")
 region = Rect2(0, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_4y8nt"]
-atlas = ExtResource("2_ybirc")
+atlas = ExtResource("2_adui1")
 region = Rect2(32, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_51qoa"]
-atlas = ExtResource("2_ybirc")
+atlas = ExtResource("2_adui1")
 region = Rect2(64, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ahhxg"]
-atlas = ExtResource("2_ybirc")
+atlas = ExtResource("2_adui1")
 region = Rect2(96, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_uh5m8"]
-atlas = ExtResource("2_ybirc")
+atlas = ExtResource("2_adui1")
 region = Rect2(128, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_wvt4o"]
-atlas = ExtResource("2_ybirc")
+atlas = ExtResource("2_adui1")
 region = Rect2(160, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_qar2q"]
-atlas = ExtResource("2_ybirc")
+atlas = ExtResource("2_adui1")
 region = Rect2(192, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_o7gi6"]
-atlas = ExtResource("2_ybirc")
+atlas = ExtResource("2_adui1")
 region = Rect2(224, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_a8s2y"]
-atlas = ExtResource("2_ybirc")
+atlas = ExtResource("2_adui1")
 region = Rect2(256, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_u5prm"]
-atlas = ExtResource("2_ybirc")
+atlas = ExtResource("2_adui1")
 region = Rect2(288, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_mm78y"]
-atlas = ExtResource("2_ybirc")
+atlas = ExtResource("2_adui1")
 region = Rect2(320, 0, 32, 32)
 
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_t7g2k"]
-load_path = "res://.godot/imported/Desappearing (96x96).png-674d49e945427ea2a5a30d42cefa208f.ctex"
-
 [sub_resource type="AtlasTexture" id="AtlasTexture_y0n16"]
-atlas = SubResource("CompressedTexture2D_t7g2k")
+atlas = ExtResource("4_bpmpa")
 region = Rect2(0, 0, 96, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7omi3"]
-atlas = SubResource("CompressedTexture2D_t7g2k")
+atlas = ExtResource("4_bpmpa")
 region = Rect2(96, 0, 96, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_b2ogr"]
-atlas = SubResource("CompressedTexture2D_t7g2k")
+atlas = ExtResource("4_bpmpa")
 region = Rect2(192, 0, 96, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_0tkw5"]
-atlas = SubResource("CompressedTexture2D_t7g2k")
+atlas = ExtResource("4_bpmpa")
 region = Rect2(288, 0, 96, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_bkomu"]
-atlas = SubResource("CompressedTexture2D_t7g2k")
+atlas = ExtResource("4_bpmpa")
 region = Rect2(384, 0, 96, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_owpuf"]
-atlas = SubResource("CompressedTexture2D_t7g2k")
+atlas = ExtResource("4_bpmpa")
 region = Rect2(480, 0, 96, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_k7erj"]
-atlas = SubResource("CompressedTexture2D_t7g2k")
+atlas = ExtResource("4_bpmpa")
 region = Rect2(576, 0, 96, 96)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_bokbg"]
-atlas = ExtResource("4_u0bol")
+atlas = ExtResource("4_t4piw")
 region = Rect2(0, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_5limw"]
-atlas = ExtResource("4_u0bol")
+atlas = ExtResource("4_t4piw")
 region = Rect2(32, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ca6x6"]
-atlas = ExtResource("4_u0bol")
+atlas = ExtResource("4_t4piw")
 region = Rect2(64, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_36peu"]
-atlas = ExtResource("4_u0bol")
+atlas = ExtResource("4_t4piw")
 region = Rect2(96, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_fjybs"]
-atlas = ExtResource("4_u0bol")
+atlas = ExtResource("4_t4piw")
 region = Rect2(128, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ylgdq"]
-atlas = ExtResource("4_u0bol")
+atlas = ExtResource("4_t4piw")
 region = Rect2(160, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_7rtly"]
-atlas = ExtResource("4_u0bol")
+atlas = ExtResource("4_t4piw")
 region = Rect2(192, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_q73ob"]
-atlas = ExtResource("4_u0bol")
+atlas = ExtResource("4_t4piw")
 region = Rect2(224, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_2jk6r"]
-atlas = ExtResource("4_u0bol")
+atlas = ExtResource("4_t4piw")
 region = Rect2(256, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_4npsk"]
-atlas = ExtResource("4_u0bol")
+atlas = ExtResource("4_t4piw")
 region = Rect2(288, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_q7dvd"]
-atlas = ExtResource("4_u0bol")
+atlas = ExtResource("4_t4piw")
 region = Rect2(320, 0, 32, 32)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_1dnyb"]
-atlas = ExtResource("4_u0bol")
+atlas = ExtResource("4_t4piw")
 region = Rect2(352, 0, 32, 32)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_7lnoa"]
@@ -253,7 +249,7 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("3_y4x2i")
+"texture": ExtResource("1_kuuou")
 }],
 "loop": true,
 "name": &"jump",
@@ -305,7 +301,7 @@ animations = [{
 size = Vector2(42, 45)
 
 [node name="CharacterBody2D" type="CharacterBody2D"]
-script = ExtResource("1_g7alq")
+script = ExtResource("1_d545y")
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="."]
 texture_filter = 1

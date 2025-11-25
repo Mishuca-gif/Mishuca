@@ -1,0 +1,15 @@
+TextureButton
+Button
+Node
+HBoxContainer
+VBoxContainer
+Label
+Panel
+CollisionShape2D
+Area2D
+AnimatedSprite2D
+RigidBody2D
+TextureRect
+CanvasLayer
+Sprite2D
+Camera2D

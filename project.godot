@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="commit1"
+config/name="commit2"
 run/main_scene="uid://qefh326gek2b"
 config/features=PackedStringArray("4.5", "Mobile")
 
