@@ -1,6 +1,8 @@
 extends RigidBody2D
 
 @onready var game_manager: Node = %GameManager
+
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
@@ -16,8 +18,9 @@ func _on_area_2d_body_entered(body: Node2D) -> void:
 		var y_delta = position.y - body.position.y
 		var x_delta = body.position.x - position.x
 		if (y_delta > 20):
-			print("Destroy enemy")
+			print("Destroy enemy") 
 			queue_free()
+			
 			body.jump()
 		else:
 			print("Decrease player health")

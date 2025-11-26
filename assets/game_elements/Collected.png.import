@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cpo2c116m5anp"
-path="res://.godot/imported/Restart.png-f4590f1d76cb1a56ae0c2c3ea017aa87.ctex"
+uid="uid://cq641bnuqor2f"
+path="res://.godot/imported/Collected.png-8746df0132f2bab188463856745e3e11.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/font/Restart.png"
-dest_files=["res://.godot/imported/Restart.png-f4590f1d76cb1a56ae0c2c3ea017aa87.ctex"]
+source_file="res://assets/game_elements/Collected.png"
+dest_files=["res://.godot/imported/Collected.png-8746df0132f2bab188463856745e3e11.ctex"]
 
 [params]
 

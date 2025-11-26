@@ -1,4 +1,4 @@
-[gd_scene load_steps=46 format=3 uid="uid://duwg36ekeqf02"]
+[gd_scene load_steps=47 format=3 uid="uid://duwg36ekeqf02"]
 
 [ext_resource type="Script" uid="uid://dopuxvaiquyi" path="res://scene/game_objects/main_caracter.gd" id="1_d545y"]
 [ext_resource type="Texture2D" uid="uid://ditwhsfiw2bn4" path="res://assets/character/Jump (32x32).png" id="1_kuuou"]
@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://bpts0eev4o881" path="res://assets/game_elements/Appearing (96x96).png" id="2_bqt6m"]
 [ext_resource type="Texture2D" uid="uid://sepcvygjsxrh" path="res://assets/game_elements/Desappearing (96x96).png" id="4_bpmpa"]
 [ext_resource type="Texture2D" uid="uid://8mcv4bxiwd5l" path="res://assets/character/Run (32x32).png" id="4_t4piw"]
+[ext_resource type="AudioStream" uid="uid://5pj1oxfuh705" path="res://assets/Musica/jump-sound-8-beat-trampoline.mp3" id="7_bpmpa"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_hxsty"]
 atlas = ExtResource("2_bqt6m")
@@ -181,7 +182,7 @@ animations = [{
 }],
 "loop": true,
 "name": &"aparition",
-"speed": 5.0
+"speed": 10.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -245,7 +246,7 @@ animations = [{
 }],
 "loop": true,
 "name": &"disparition",
-"speed": 5.0
+"speed": 10.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -298,7 +299,7 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_d545y"]
-size = Vector2(42, 49)
+size = Vector2(42, 45)
 
 [node name="CharacterBody2D" type="CharacterBody2D"]
 script = ExtResource("1_d545y")
@@ -310,7 +311,13 @@ scale = Vector2(1.84375, 1.84375)
 sprite_frames = SubResource("SpriteFrames_7lnoa")
 animation = &"run"
 autoplay = "default"
+frame_progress = 0.6433086
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(13, 18.5)
+position = Vector2(13, 16.5)
 shape = SubResource("RectangleShape2D_d545y")
+
+[node name="jumping" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("7_bpmpa")
+autoplay = true
+bus = &"SFX"

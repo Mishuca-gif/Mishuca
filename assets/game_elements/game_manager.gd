@@ -7,6 +7,8 @@ var points =0
 var lives = 3
 
 
+
+
 func decrease_health():
 	lives -= 1
 	print(lives)
@@ -24,3 +26,7 @@ func add_point():
 	points +=1
 	print (points)
 	points_label.text = "Points: " + str( points)
+
+
+func _on_resume_pressed() -> void:
+	pass # Replace with function body.

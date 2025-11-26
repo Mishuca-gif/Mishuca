@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d5awkonvd6j8"
-path="res://.godot/imported/Settings.png-d81ee6ac03c0e7cb5cda4139b7265dca.ctex"
+uid="uid://duu8g5iet0jgw"
+path="res://.godot/imported/pngwing.com.png-4e9f901209d7194f8a81696820ccbb55.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/font/Settings.png"
-dest_files=["res://.godot/imported/Settings.png-d81ee6ac03c0e7cb5cda4139b7265dca.ctex"]
+source_file="res://assets/game_elements/pngwing.com.png"
+dest_files=["res://.godot/imported/pngwing.com.png-4e9f901209d7194f8a81696820ccbb55.ctex"]
 
 [params]
 

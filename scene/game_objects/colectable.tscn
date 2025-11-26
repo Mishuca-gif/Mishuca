@@ -1,7 +1,8 @@
-[gd_scene load_steps=22 format=3 uid="uid://hdgjk8wrry4y"]
+[gd_scene load_steps=29 format=3 uid="uid://hdgjk8wrry4y"]
 
 [ext_resource type="Script" uid="uid://dtcqxf6jg1jvv" path="res://scene/game_objects/colectable.gd" id="1_bvxjh"]
 [ext_resource type="Texture2D" uid="uid://cluql2jsvifn" path="res://assets/game_elements/Bananas.png" id="1_vb2rh"]
+[ext_resource type="Texture2D" uid="uid://cq641bnuqor2f" path="res://assets/game_elements/Collected.png" id="3_vmsyw"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_bvxjh"]
 atlas = ExtResource("1_vb2rh")
@@ -71,6 +72,30 @@ region = Rect2(480, 0, 32, 32)
 atlas = ExtResource("1_vb2rh")
 region = Rect2(512, 0, 32, 32)
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_8g7rx"]
+atlas = ExtResource("3_vmsyw")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_14372"]
+atlas = ExtResource("3_vmsyw")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fbkoa"]
+atlas = ExtResource("3_vmsyw")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ya8s"]
+atlas = ExtResource("3_vmsyw")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pfcyo"]
+atlas = ExtResource("3_vmsyw")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s64ye"]
+atlas = ExtResource("3_vmsyw")
+region = Rect2(160, 0, 32, 32)
+
 [sub_resource type="SpriteFrames" id="SpriteFrames_s2mln"]
 animations = [{
 "frames": [{
@@ -128,6 +153,29 @@ animations = [{
 "loop": true,
 "name": &"default",
 "speed": 20.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8g7rx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_14372")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fbkoa")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1ya8s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pfcyo")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s64ye")
+}],
+"loop": true,
+"name": &"dissapearing",
+"speed": 11.0
 }]
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_ro0ix"]
@@ -141,8 +189,10 @@ script = ExtResource("1_bvxjh")
 position = Vector2(17.5, 17.5)
 scale = Vector2(2.09375, 2.09375)
 sprite_frames = SubResource("SpriteFrames_s2mln")
+animation = &"dissapearing"
 autoplay = "default"
-frame_progress = 0.9768679
+frame = 2
+frame_progress = 0.69226015
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(18, 16)

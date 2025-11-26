@@ -1,16 +1,23 @@
-[gd_scene load_steps=14 format=3 uid="uid://b85qix6bg7hhw"]
+[gd_scene load_steps=31 format=3 uid="uid://b85qix6bg7hhw"]
 
 [ext_resource type="Script" uid="uid://dfr7tjgx6fg1o" path="res://assets/game_elements/game_manager.gd" id="1_iorjr"]
 [ext_resource type="Texture2D" uid="uid://bhwcx3g6qxq48" path="res://assets/background/Gray.png" id="2_lg4fo"]
 [ext_resource type="Texture2D" uid="uid://dwcspvpkgj7wt" path="res://assets/terrain/Terrain (16x16).png" id="3_5ksox"]
 [ext_resource type="PackedScene" uid="uid://duwg36ekeqf02" path="res://scene/game_objects/main_caracter.tscn" id="4_8hvcc"]
 [ext_resource type="PackedScene" uid="uid://hdgjk8wrry4y" path="res://scene/game_objects/colectable.tscn" id="5_imcex"]
+[ext_resource type="AudioStream" uid="uid://bbgibylu8upmt" path="res://assets/Musica/lost-money-on-the-game-account.mp3" id="6_5iigp"]
 [ext_resource type="PackedScene" uid="uid://b3stdpxfetsi1" path="res://scene/game_objects/finish.tscn" id="6_iim8x"]
 [ext_resource type="PackedScene" uid="uid://23ps2h5lp0su" path="res://scene/levels/level3.tscn" id="7_iorjr"]
 [ext_resource type="Texture2D" uid="uid://caka8f04fv6nq" path="res://assets/game_elements/heart pixel art 32x32.png" id="8_5ksox"]
 [ext_resource type="Script" uid="uid://8qu2jd70jxyf" path="res://scene/levels/pause.gd" id="9_8hvcc"]
 [ext_resource type="Texture2D" uid="uid://dqu68r2m3lqni" path="res://assets/game_elements/Restart.png" id="10_imcex"]
 [ext_resource type="Texture2D" uid="uid://cl7jpm0378mws" path="res://assets/game_elements/Settings.png" id="11_iim8x"]
+[ext_resource type="FontFile" uid="uid://dr8ur2vxfcrou" path="res://assets/font/PixelifySans-VariableFont_wght.ttf" id="11_y8yp1"]
+[ext_resource type="Script" uid="uid://d2co7w1l2wg8c" path="res://scene/levels/audio_control.gd" id="12_tjnna"]
+[ext_resource type="AudioStream" uid="uid://buijgg0iwpbxb" path="res://assets/Musica/game-gaming-minecraft-background-music-362844.mp3" id="13_5iigp"]
+[ext_resource type="Script" uid="uid://cpfh6c74yl2p2" path="res://scene/levels/sfx.gd" id="14_sbsp8"]
+[ext_resource type="Texture2D" uid="uid://duu8g5iet0jgw" path="res://assets/game_elements/pngwing.com.png" id="15_6tofd"]
+[ext_resource type="Texture2D" uid="uid://csr803h5fqqjg" path="res://assets/game_elements/pngwing.com (1).png" id="16_8n1hl"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_7mycd"]
 texture = ExtResource("3_5ksox")
@@ -206,6 +213,94 @@ texture = ExtResource("3_5ksox")
 physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_7mycd")
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a4p7q"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6tofd"]
+bg_color = Color(0.8, 0.8, 0.8, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.26666668, 0.6, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8n1hl"]
+bg_color = Color(0.9019608, 0.9019608, 0.9019608, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.4, 0.8, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x3wp6"]
+bg_color = Color(1, 1, 1, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rthh6"]
+bg_color = Color(0.8, 0.8, 0.8, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.26666668, 0.6, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j66qu"]
+bg_color = Color(0.9019608, 0.9019608, 0.9019608, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.4, 0.8, 1)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_cqp6a"]
+color = Color(1, 1, 1, 1)
+thickness = 8
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_3opm6"]
+color = Color(0.2600161, 0.47939676, 1, 1)
+thickness = 8
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_7q53w"]
+color = Color(1, 1, 1, 1)
+thickness = 8
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_xi1au"]
+color = Color(0.25882354, 0.47843137, 1, 1)
+thickness = 8
+
 [node name="Node" type="Node"]
 
 [node name="GameManager" type="Node" parent="." node_paths=PackedStringArray("hearts")]
@@ -234,7 +329,13 @@ layer_0/tile_data = PackedInt32Array(851968, 851968, 4, 851969, 851968, 4, 85197
 position = Vector2(153, 536)
 
 [node name="Camera2D" type="Camera2D" parent="SceneObjects/CharacterBody2D"]
-position = Vector2(14, 14)
+position = Vector2(18, 18)
+zoom = Vector2(1.5, 1.5)
+limit_left = -15
+limit_top = 0
+limit_right = 2365
+limit_bottom = 676
+limit_smoothed = true
 position_smoothing_enabled = true
 position_smoothing_speed = 7.0
 
@@ -270,11 +371,40 @@ position = Vector2(1839, 437)
 [node name="Colectable10" parent="SceneObjects/collectables group" instance=ExtResource("5_imcex")]
 position = Vector2(1967, 195)
 
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer" parent="SceneObjects/collectables group"]
+stream = ExtResource("6_5iigp")
+bus = &"SFX"
+
 [node name="Finish" parent="SceneObjects" instance=ExtResource("6_iim8x")]
 position = Vector2(218, -143)
 target_level = ExtResource("7_iorjr")
 
+[node name="nivel2" type="AudioStreamPlayer" parent="."]
+process_mode = 3
+stream = ExtResource("13_5iigp")
+autoplay = true
+bus = &"Music"
+
 [node name="UI" type="CanvasLayer" parent="."]
+
+[node name="Panel" type="Panel" parent="UI"]
+offset_left = 23.0
+offset_top = 88.0
+offset_right = 220.0
+offset_bottom = 153.0
+
+[node name="PointsLabel" type="Label" parent="UI/Panel"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 30
+text = "Points: 0"
+horizontal_alignment = 1
+vertical_alignment = 1
 
 [node name="Hearts" type="Panel" parent="UI"]
 anchors_preset = 1
@@ -336,16 +466,19 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -177.0
-offset_top = -123.0
-offset_right = 183.0
-offset_bottom = -35.0
+offset_left = -263.0
+offset_top = -182.0
+offset_right = 259.0
+offset_bottom = -80.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_font_sizes/font_size = 50
+theme_override_fonts/font = ExtResource("11_y8yp1")
+theme_override_font_sizes/font_size = 84
 text = "GAME PAUSED"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="UI/Pause/PausePanel"]
+[node name="MainButtons" type="VBoxContainer" parent="UI/Pause/PausePanel"]
+unique_name_in_owner = true
+visible = false
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.5
@@ -360,38 +493,153 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 16
 
-[node name="Resume" type="Button" parent="UI/Pause/PausePanel/VBoxContainer"]
+[node name="Resume" type="Button" parent="UI/Pause/PausePanel/MainButtons"]
 process_mode = 3
 texture_filter = 1
 layout_mode = 2
-theme_override_font_sizes/font_size = 30
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.4, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0.2, 0.4, 1)
+theme_override_fonts/font = ExtResource("11_y8yp1")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_a4p7q")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_6tofd")
+theme_override_styles/hover = SubResource("StyleBoxFlat_8n1hl")
 text = "Resume"
 
-[node name="Menu" type="Button" parent="UI/Pause/PausePanel/VBoxContainer"]
+[node name="Options" type="Button" parent="UI/Pause/PausePanel/MainButtons"]
 process_mode = 3
 texture_filter = 1
 layout_mode = 2
-theme_override_font_sizes/font_size = 30
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.4, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0.2, 0.4, 1)
+theme_override_fonts/font = ExtResource("11_y8yp1")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_a4p7q")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_6tofd")
+theme_override_styles/hover = SubResource("StyleBoxFlat_8n1hl")
+text = "Options
+"
+
+[node name="Menu" type="Button" parent="UI/Pause/PausePanel/MainButtons"]
+process_mode = 3
+texture_filter = 1
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.4, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0.2, 0.4, 1)
+theme_override_fonts/font = ExtResource("11_y8yp1")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_x3wp6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rthh6")
+theme_override_styles/hover = SubResource("StyleBoxFlat_j66qu")
 text = "Go to main menu"
 
-[node name="Panel" type="Panel" parent="UI"]
-offset_left = 23.0
-offset_top = 88.0
-offset_right = 220.0
-offset_bottom = 153.0
-
-[node name="PointsLabel" type="Label" parent="UI/Panel"]
-unique_name_in_owner = true
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
+[node name="Options" type="Panel" parent="UI/Pause"]
+visible = false
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -316.0
+offset_top = -159.0
+offset_right = 320.62134
+offset_bottom = 267.29883
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_font_sizes/font_size = 30
-text = "Points: 0"
+
+[node name="Label" type="Label" parent="UI/Pause/Options"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 70.149414
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("11_y8yp1")
+theme_override_font_sizes/font_size = 45
+text = "Options"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="Back" type="Button" parent="UI/Pause/Options"]
+process_mode = 3
+texture_filter = 1
+layout_mode = 0
+offset_left = 138.0
+offset_top = 324.0
+offset_right = 488.6604
+offset_bottom = 387.0
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.4, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0.2, 0.4, 1)
+theme_override_fonts/font = ExtResource("11_y8yp1")
+theme_override_font_sizes/font_size = 40
+theme_override_styles/normal = SubResource("StyleBoxFlat_x3wp6")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rthh6")
+theme_override_styles/hover = SubResource("StyleBoxFlat_j66qu")
+text = "Back"
+
+[node name="AudioControl" type="HSlider" parent="UI/Pause/Options"]
+process_mode = 3
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -188.31067
+offset_top = -124.149414
+offset_right = 251.68933
+offset_bottom = -92.149414
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/slider = SubResource("StyleBoxLine_cqp6a")
+theme_override_styles/grabber_area = SubResource("StyleBoxLine_3opm6")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxLine_3opm6")
+max_value = 1.0
+step = 0.01
+value = 0.5
+tick_count = 1
+ticks_on_borders = true
+script = ExtResource("12_tjnna")
+
+[node name="sfx" type="HSlider" parent="UI/Pause/Options"]
+process_mode = 3
+layout_mode = 0
+offset_left = 132.0
+offset_top = 148.0
+offset_right = 573.0
+offset_bottom = 201.0
+theme_override_styles/slider = SubResource("StyleBoxLine_7q53w")
+theme_override_styles/grabber_area = SubResource("StyleBoxLine_xi1au")
+theme_override_styles/grabber_area_highlight = SubResource("StyleBoxLine_xi1au")
+max_value = 1.0
+step = 0.05
+value = 0.5
+ticks_on_borders = true
+script = ExtResource("14_sbsp8")
+
+[node name="TextureRect" type="TextureRect" parent="UI/Pause/Options"]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 0.031000001
+anchor_bottom = 0.094000004
+offset_left = 31.0
+offset_top = 75.0
+offset_right = 76.061615
+offset_bottom = 92.92791
+texture = ExtResource("15_6tofd")
+expand_mode = 1
+
+[node name="TextureRect2" type="TextureRect" parent="UI/Pause/Options"]
+layout_mode = 0
+offset_left = 34.0
+offset_top = 139.0
+offset_right = 87.0
+offset_bottom = 193.0
+texture = ExtResource("16_8n1hl")
+expand_mode = 1
 
 [node name="restart_settings" type="Node" parent="UI"]
 
@@ -406,7 +654,6 @@ size_flags_horizontal = 3
 size_flags_vertical = 3
 texture_normal = ExtResource("10_imcex")
 stretch_mode = 3
-metadata/_edit_use_anchors_ = true
 
 [node name="settings" type="TextureButton" parent="UI/restart_settings"]
 texture_filter = 1
@@ -420,7 +667,11 @@ size_flags_vertical = 3
 texture_normal = ExtResource("11_iim8x")
 stretch_mode = 3
 
-[connection signal="pressed" from="UI/Pause/PausePanel/VBoxContainer/Resume" to="UI/Pause" method="_on_button_pressed"]
-[connection signal="pressed" from="UI/Pause/PausePanel/VBoxContainer/Menu" to="UI/Pause" method="_on_menu_pressed"]
+[connection signal="pressed" from="UI/Pause/PausePanel/MainButtons/Resume" to="UI/Pause" method="_on_resume_pressed"]
+[connection signal="pressed" from="UI/Pause/PausePanel/MainButtons/Options" to="UI/Pause" method="_on_options_pressed"]
+[connection signal="pressed" from="UI/Pause/PausePanel/MainButtons/Menu" to="UI/Pause" method="_on_menu_pressed"]
+[connection signal="pressed" from="UI/Pause/Options/Back" to="UI/Pause" method="_on_back_options_pressed"]
+[connection signal="value_changed" from="UI/Pause/Options/AudioControl" to="UI/Pause/Options/AudioControl" method="_on_value_changed"]
+[connection signal="value_changed" from="UI/Pause/Options/sfx" to="UI/Pause/Options/sfx" method="_on_value_changed"]
 [connection signal="pressed" from="UI/restart_settings/restart" to="UI/Pause" method="_on_restart_pressed"]
 [connection signal="pressed" from="UI/restart_settings/settings" to="UI/Pause" method="_on_settings_pressed"]
